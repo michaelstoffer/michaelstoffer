@@ -6005,16 +6005,16 @@
         },
         {
             "name": "spatie/yaml-front-matter",
-            "version": "2.1.1",
+            "version": "2.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/spatie/yaml-front-matter.git",
-                "reference": "3066996d0e4ed74bcc22c261084a9df727bf7e36"
+                "reference": "d1db34e0805796c911eee2c6b14d0c7b8cd94c73"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spatie/yaml-front-matter/zipball/3066996d0e4ed74bcc22c261084a9df727bf7e36",
-                "reference": "3066996d0e4ed74bcc22c261084a9df727bf7e36",
+                "url": "https://api.github.com/repos/spatie/yaml-front-matter/zipball/d1db34e0805796c911eee2c6b14d0c7b8cd94c73",
+                "reference": "d1db34e0805796c911eee2c6b14d0c7b8cd94c73",
                 "shasum": ""
             },
             "require": {
@@ -6051,7 +6051,7 @@
                 "yaml"
             ],
             "support": {
-                "source": "https://github.com/spatie/yaml-front-matter/tree/2.1.1"
+                "source": "https://github.com/spatie/yaml-front-matter/tree/2.1.2"
             },
             "funding": [
                 {
@@ -6063,7 +6063,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2025-11-24T16:17:28+00:00"
+            "time": "2026-12-16T10:50:23+00:00"
         },
         {
             "name": "symfony/clock",
